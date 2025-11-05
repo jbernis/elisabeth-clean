@@ -1,0 +1,21 @@
+# Ignore everything except files needed for Shopify themes
+# Node modules and build artifacts
+node_modules/
+.DS_Store
+*.log
+*.tmp
+*.env
+*.local
+*.zip
+*.tar.gz
+# VS Code settings
+.vscode/
+# OS generated files
+Thumbs.db
+# Ignore source files not needed by Shopify
+src/
+# Ignore config files not needed by Shopify
+*.code-workspace
+# Ignore test files
+__tests__/
+*.test.*
